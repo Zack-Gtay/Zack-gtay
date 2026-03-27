@@ -1,5 +1,5 @@
 # 💫 About Me:
-🙌 Ask me about any tech-related stuff.<br>📧 How to reach me - Zackgtay@gmail.com<br>⚡ Fun fact: Spaces are better than tabs
+Ask me about any tech-related stuff.<br>📧 How to reach me - Zackgtay@gmail.com<br>⚡ Fun fact: Spaces are better than tabs
 
 
 ## 🌐 Socials:
