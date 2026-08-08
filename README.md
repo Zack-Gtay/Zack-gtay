@@ -1,6 +1,6 @@
 # Zakaria El Gtay
 
-### Full-Stack Developer · Backend Engineering · Python · FastAPI · Angular
+### Full-Stack Developer · Front/Backend Engineering · Python · Angular/React · SpringBoot · .NET · NestJS/Node.js
 
 Full-Stack Developer focused on **backend engineering, API development, data processing, automation, and scalable application architecture**, with hands-on experience across **Python, FastAPI, Django, Angular, TypeScript, Node.js, and .NET**.
 
