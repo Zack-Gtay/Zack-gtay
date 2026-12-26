@@ -1,60 +1,121 @@
 # Zakaria El Gtay
 
-### Full-Stack Developer · Front/Backend Engineering · Python · Angular/React · SpringBoot · .NET · NestJS/Node.js
+### Senior Full-Stack Engineer · .NET/Spring Boot & Angular · Enterprise Architecture · AI Engineering
 
-Full-Stack Developer focused on **backend engineering, API development, data processing, automation, and scalable application architecture**, with hands-on experience across **Python, FastAPI, Django, Angular, TypeScript, Node.js, and .NET**.
+Full-Stack Software Engineer with **4+ years of experience** building and delivering production systems across **ERP, E-commerce, FinTech, HRTech, and EdTech**.
 
-I build and maintain production systems across the full software lifecycle — from **technical design and backend/frontend development to database integration, automation, deployment, and production support**.
+Specialized in **C#/.NET, ASP.NET Core, Angular, distributed systems, enterprise integrations, and performance optimization**. Experienced in designing scalable architectures, building event-driven middleware, optimizing database-intensive applications, and delivering end-to-end software solutions.
 
-My engineering interests include **REST APIs, microservices, Micro-Frontend architecture, event-driven systems, data processing, automation, and AI-assisted applications**.
+I take an **AI-first engineering approach**, leveraging Claude Code, reusable engineering skills, LLM integrations, RAG, and Model Context Protocol (MCP) to accelerate development and improve engineering workflows.
 
----
-## Tech Stack
-
-### Backend
-`Python` `FastAPI` `Django` `Node.js` `NestJS` `.NET` `ASP.NET Core` `Spring Boot` 
-### Frontend
-`Angular` `TypeScript` `React` `RxJS` `NgRx` `Redux` 
-
-### Data & Databases
-`MongoDB` `PostgreSQL` `SQL Server` `MySQL` `Redis`
-
-### Architecture
-`Microservices` `Micro-Frontend` `Clean Architecture` `DDD` `CQRS` `Event-Driven Architecture`
-
-### DevOps & Tools
-`Docker` `Git` `GitLab CI/CD` `Swagger` `Postman`
-
-### AI & Data
-`LLMs` `MongoDB Atlas Vector Search` `Qwen` `Ollama` `Claude`
+I value pragmatic architecture, clean code, measurable business impact, and solutions that solve real operational problems.
 
 ---
 
-## What I Work On
+## 🚀 Engineering Highlights
 
-- Backend services and **REST APIs**
-- Data processing and **Python automation**
-- Full-stack applications with **Angular**
-- **Microservices** and distributed systems
-- **Micro-Frontend** architectures
-- AI-assisted applications and LLM integrations
-- Database design and performance optimization
-- Production systems, CI/CD, and deployment
+- **85+ hours/month saved** through intelligent ERP and e-commerce automation using Acumatica ERP, Azure Functions, and asynchronous middleware.
+- **88% faster reporting endpoint**, reducing response time from 26 seconds to 3 seconds through SQL optimization and distributed caching.
+- **4 production SaaS platforms delivered** across HRTech, EdTech, gifting, and appointment booking.
+- **AI-first engineering introduced to two teams** through Claude Code and reusable engineering skills.
+- Designed reusable architecture foundations, including modular monoliths, DAO layers, and shared authentication packages.
 
 ---
 
-## Get In Touch
-- [LinkedIn](https://linkedin.com/in/zakaria-el-gtay)
-- [Email](mailto:zackgtay@gmail.com)
+## 🛠️ Tech Stack
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=zack-gtay&theme=react&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=zack-gtay&theme=react&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=zack-gtay&theme=react&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+### Backend Engineering
+`C#` `C# 14` `.NET 8/9/10` `ASP.NET Core` `Minimal APIs` `Entity Framework Core` `Dapper` `ADO.NET` `LINQ` `Spring Boot`
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+### Frontend Engineering
+`Angular` `TypeScript` `Angular Material` `NgRx` `RxJS` `Signals` `React` `Redux` `JavaScript` `TailwindCSS`
+
+### AI Engineering & LLMs
+`Claude Code` `Claude API` `MCP` `LLM Integrations` `RAG` `AI Agents` `Tool Calling` `Semantic Kernel` `Microsoft.Extensions.AI` `Vector Search` `pgvector` `Prompt Engineering`
+
+### Architecture & Design
+`Microservices` `Modular Monolith` `Event-Driven Architecture` `Clean Architecture` `Domain-Driven Design` `CQRS` `Repository Pattern` `Unit of Work` `DAO` `Distributed Systems`
+
+### Databases & Messaging
+`SQL Server` `PostgreSQL` `MongoDB` `Redis` `RabbitMQ` `Azure Queue Storage`
+
+### Cloud & DevOps
+`Microsoft Azure` `AWS` `Azure Functions` `Azure Key Vault` `Application Insights` `Docker` `GitLab CI/CD` `GitHub Actions` `Git`
+
+### Testing & Engineering Practices
+`xUnit` `Jest` `Playwright` `Unit Testing` `Integration Testing` `Code Reviews` `UML` `Merise`
+
 ---
-[![](https://visitcount.itsvg.in/api?id=zack-gtay&icon=0&color=1)](https://visitcount.itsvg.in)
+
+## 💡 What I Build
+
+- Enterprise backend systems and REST APIs.
+- Full-stack applications with .NET and Angular.
+- ERP and e-commerce integrations.
+- Event-driven microservices and asynchronous processing pipelines.
+- Modular monoliths and reusable software architecture.
+- High-performance database access and reporting systems.
+- AI-powered applications, agents, and internal tooling.
+- Business process automation and intelligent document processing.
+
+---
+
+## 🏗️ Selected Projects
+
+### Jobdo.io — HRTech Platform
+Career coaching and candidate development platform enabling coaches to manage activities and track job-search progress.
+
+### YallaFarha — Digital Gifting Platform
+Mobile gifting experience for the UAE market, covering backend architecture, business workflows, and deployment.
+
+### EdTech — Career Development Platform
+Career development and job-seeking support platform with learning and candidate progression features.
+
+### BarbiereFacile — Booking SaaS
+Commission-free appointment booking and management platform for barbershops, delivered as a Progressive Web App.
+
+---
+
+## 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zack-gtay&theme=react&hide_border=true&include_all_commits=true&count_private=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=zack-gtay&theme=react&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zack-gtay&theme=react&hide_border=true&layout=compact)
+
+---
+
+## 🎓 Education
+
+**B.Eng. Software Engineering** — Cardiff Metropolitan University  
+First Class Honours · 2024
+
+**Bachelor in Software Engineering** — Final International University  
+GPA: 3.8/4.0 · 2020–2023
+
+**Executive Master in Artificial Intelligence** — UM6P  
+Expected to start in October 2027
+
+---
+
+## 📜 Certifications & Professional Development
+
+- Azure Solutions Architect Expert — In Preparation
+- PMP — In Preparation
+- AWS Cloud Computing Essentials
+- AWS Solutions Architect: Fundamentals of Architecting
+
+
+---
+
+## 🤝 Let's Connect
+
+Interested in enterprise software architecture, AI engineering, .NET ecosystems, and building products that solve real business problems.
+
+- **LinkedIn:** [linkedin.com/in/zakaria-el-gtay](https://linkedin.com/in/zakaria-el-gtay)
+- **Email:** [mr.zack.gtay@gmail.com](mailto:mr.zack.gtay@gmail.com)
+
+---
+
+<sub>Building pragmatic software. Automating complexity. Engineering with AI.</sub>
