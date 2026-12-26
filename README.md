@@ -12,7 +12,7 @@ I value pragmatic architecture, clean code, measurable business impact, and solu
 
 ---
 
-## 🚀 Engineering Highlights
+## Engineering Highlights
 
 - **85+ hours/month saved** through intelligent ERP and e-commerce automation using Acumatica ERP, Azure Functions, and asynchronous middleware.
 - **88% faster reporting endpoint**, reducing response time from 26 seconds to 3 seconds through SQL optimization and distributed caching.
@@ -22,7 +22,7 @@ I value pragmatic architecture, clean code, measurable business impact, and solu
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend Engineering
 `C#` `C# 14` `.NET 8/9/10` `ASP.NET Core` `Minimal APIs` `Entity Framework Core` `Dapper` `ADO.NET` `LINQ` `Spring Boot`
@@ -47,7 +47,7 @@ I value pragmatic architecture, clean code, measurable business impact, and solu
 
 ---
 
-## 💡 What I Build
+## What I Build
 
 - Enterprise backend systems and REST APIs.
 - Full-stack applications with .NET and Angular.
@@ -60,7 +60,7 @@ I value pragmatic architecture, clean code, measurable business impact, and solu
 
 ---
 
-## 🏗️ Selected Projects
+## Selected Projects
 
 ### Jobdo.io — HRTech Platform
 Career coaching and candidate development platform enabling coaches to manage activities and track job-search progress.
@@ -76,7 +76,7 @@ Commission-free appointment booking and management platform for barbershops, del
 
 ---
 
-## 📈 GitHub Statistics
+## GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zack-gtay&theme=react&hide_border=true&include_all_commits=true&count_private=true)
 
@@ -86,7 +86,7 @@ Commission-free appointment booking and management platform for barbershops, del
 
 ---
 
-## 🎓 Education
+## Education
 
 **B.Eng. Software Engineering** — Cardiff Metropolitan University  
 First Class Honours · 2024
@@ -99,7 +99,7 @@ Expected to start in October 2027
 
 ---
 
-## 📜 Certifications & Professional Development
+## Certifications & Professional Development
 
 - Azure Solutions Architect Expert — In Preparation
 - PMP — In Preparation
